@@ -5,6 +5,7 @@
 Summary:	Microsoft Authentication Library
 Summary(pl.UTF-8):	Microsoft Authentication Library - biblioteka uwierzytelniająca Microsoftu
 Name:		python3-msal
+# python3-redis-entraid 1.1.0 expects msal < 1.34
 Version:	1.33.0
 Release:	1
 License:	MIT
